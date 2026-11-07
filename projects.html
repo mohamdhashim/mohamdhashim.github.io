@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Mohamed Hashim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Nav -->
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-bracket">{</span> mh <span class="nav__logo-bracket">}</span>
+    </a>
+    <div class="nav__links">
+      <a href="index.html" class="nav__link">About</a>
+      <a href="projects.html" class="nav__link nav__link--active">Projects</a>
+      <a href="resume.html" class="nav__link">Resume</a>
+    </div>
+    <button class="nav__hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html" class="mobile-menu__link">About</a>
+    <a href="projects.html" class="mobile-menu__link mobile-menu__link--active">Projects</a>
+    <a href="resume.html" class="mobile-menu__link">Resume</a>
+  </div>
+
+  <!-- Projects -->
+  <section class="section section--top">
+    <h2 class="section__title"><span class="section__number">03.</span> Projects</h2>
+    <p class="section__subtitle">A mix of professional work, side projects, and things I built because I was too lazy to do them manually.</p>
+
+    <div class="projects__grid">
+
+      <!-- Professional -->
+      <div class="project-card project-card--featured">
+        <div class="project-card__label">Professional</div>
+        <h3 class="project-card__title">ActiveHub — Assessments Platform</h3>
+        <p class="project-card__desc">
+          Lead backend for Pearson's education platform serving 3,000+ schools across UK & Europe. 
+          Event-driven microservices processing ~5K events/sec, AWS cost optimization (67% reduction), 
+          data sync reliability (near-zero errors), audio streaming for listening exams.
+        </p>
+        <div class="project-card__tech">
+          <span>Laravel</span><span>Kafka</span><span>AWS</span><span>Redis</span><span>MySQL</span><span>Vue.js</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://www.pearsonschoolsandfecolleges.co.uk/activehub" target="_blank" class="project-card__link">View Live ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card project-card--featured">
+        <div class="project-card__label">Professional</div>
+        <h3 class="project-card__title">Yodawy — Medical Approvals</h3>
+        <p class="project-card__desc">
+          Built the Medical Approvals web app processing thousands of daily approval requests for 
+          insurance partners (AXA, MetLife, Bupa). Backend services tracking orders across the 
+          e-pharmacy platform (1M+ downloads).
+        </p>
+        <div class="project-card__tech">
+          <span>Laravel</span><span>Java</span><span>Vert.x</span><span>Temporal.io</span><span>Kafka</span><span>MySQL</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://play.google.com/store/apps/details?id=com.medex.yodawy" target="_blank" class="project-card__link">Play Store ↗</a>
+        </div>
+      </div>
+
+      <!-- Side Projects -->
+      <div class="project-card">
+        <div class="project-card__label">Side Project</div>
+        <h3 class="project-card__title">Modrik AI</h3>
+        <p class="project-card__desc">
+          AI agents and automation experiments. Exploring how LLMs can plug into real backend systems 
+          beyond just chatbots — workflow automation, intelligent pipelines, and crazy ideas.
+        </p>
+        <div class="project-card__tech">
+          <span>Python</span><span>AI Agents</span><span>LLM</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/modrik-ai" target="_blank" class="project-card__link">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card__label">Graduation Project</div>
+        <h3 class="project-card__title">Closed-Domain Q&A System</h3>
+        <p class="project-card__desc">
+          Built a domain-specific question-answering system over Stack Overflow data using BERT and PyTorch. 
+          Benchmarked against GPT-3 and XLNet. Before ChatGPT made it cool.
+        </p>
+        <div class="project-card__tech">
+          <span>Python</span><span>BERT</span><span>PyTorch</span><span>NLP</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/mohamdhashim/Closed-domain-Question-answering-System" target="_blank" class="project-card__link">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card__label">Automation</div>
+        <h3 class="project-card__title">WikiTable2Excel</h3>
+        <p class="project-card__desc">
+          Scrapes any Wikipedia table into an Excel sheet — with all hyperlinks intact. 
+          Because someone said it couldn't be done cleanly.
+        </p>
+        <div class="project-card__tech">
+          <span>Python</span><span>BeautifulSoup</span><span>openpyxl</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/mohamdhashim/WikiTable2Excel" target="_blank" class="project-card__link">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card__label">Automation</div>
+        <h3 class="project-card__title">Generate PDFs</h3>
+        <p class="project-card__desc">
+          Reads book data from a spreadsheet and auto-generates styled PDF covers with QR codes 
+          linked to Wikipedia pages. Because why would you do that manually?
+        </p>
+        <div class="project-card__tech">
+          <span>Python</span><span>FPDF</span><span>QR Code</span>
+        </div>
+        <div class="project-card__links">
+          <a href="https://github.com/mohamdhashim/Generate_pdfs" target="_blank" class="project-card__link">GitHub ↗</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__links">
+      <a href="https://www.linkedin.com/in/mohamd-hashim" target="_blank" class="footer__link">LinkedIn</a>
+      <a href="https://github.com/mohamdhashim" target="_blank" class="footer__link">GitHub</a>
+      <a href="mailto:mohamdhashiem@gmail.com" class="footer__link">Email</a>
+    </div>
+    <p class="footer__copy">Built by Mohamed Hashim · 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

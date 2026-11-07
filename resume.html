@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume — Mohamed Hashim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Nav -->
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-bracket">{</span> mh <span class="nav__logo-bracket">}</span>
+    </a>
+    <div class="nav__links">
+      <a href="index.html" class="nav__link">About</a>
+      <a href="projects.html" class="nav__link">Projects</a>
+      <a href="resume.html" class="nav__link nav__link--active">Resume</a>
+    </div>
+    <button class="nav__hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html" class="mobile-menu__link">About</a>
+    <a href="projects.html" class="mobile-menu__link">Projects</a>
+    <a href="resume.html" class="mobile-menu__link mobile-menu__link--active">Resume</a>
+  </div>
+
+  <!-- Resume -->
+  <section class="section section--top">
+    <h2 class="section__title"><span class="section__number">04.</span> Resume</h2>
+
+    <div class="resume__download">
+      <p>Want the full document? Download it here.</p>
+      <div class="resume__download-btns">
+        <a href="Mohamed-Hashim-Resume-ATS.pdf" class="btn btn--primary" download>↓ ATS Version (2-page)</a>
+        <a href="Mohamed-Hashim-Resume-Visual.pdf" class="btn btn--ghost" download>↓ Visual Version (1-page)</a>
+      </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="resume__section">
+      <h3 class="resume__heading">Summary</h3>
+      <p class="resume__summary">
+        Software Engineer with 4+ years building production backend systems for education and healthcare 
+        platforms serving 1M+ end users. Track record of cutting cloud costs (AWS reduced to ~33%), 
+        eliminating data sync errors (~2% → ~0%), and shipping features used by 3,000+ schools across Europe. 
+        Specialized in distributed systems, event-driven architecture, and cross-team technical leadership.
+      </p>
+    </div>
+
+    <!-- Experience -->
+    <div class="resume__section">
+      <h3 class="resume__heading">Experience</h3>
+
+      <div class="resume__job">
+        <div class="resume__job-header">
+          <h4>Software Engineer III — <a href="https://www.pearsonschoolsandfecolleges.co.uk/activehub" target="_blank" class="link">Pearson</a></h4>
+          <span class="resume__date">Aug 2023 → Present</span>
+        </div>
+        <ul class="resume__list">
+          <li>Lead backend developer on the Assessments team for ActiveHub, serving 3,000+ schools across UK & Europe</li>
+          <li>Drive technical decisions and serve as primary liaison between 3-person team and 50+ engineers across integrating services</li>
+          <li>Reduced AWS compute costs to ~33% of original spend by re-architecting workloads across EC2, ECS, and RDS</li>
+          <li>Cut cross-service data sync latency from 2–3 hours to under 3 minutes via Kafka pipeline redesign (~5K events/sec peak)</li>
+          <li>Improved sync reliability from ~2% error rate to near-zero through idempotent design and dead-letter handling</li>
+          <li>Introduced unit testing standards from scratch — grew coverage from 0% to 40%+ across critical services</li>
+          <li>Built on-demand audio streaming for listening exams using AWS S3 + CloudFront</li>
+          <li>Operate at scale: 500K+ records, up to 50K monthly-active teachers during exam periods</li>
+        </ul>
+        <div class="resume__tech">PHP/Laravel · Vue.js · MySQL · Redis · Kafka · AWS · GitHub Actions · BugSnag</div>
+      </div>
+
+      <div class="resume__job">
+        <div class="resume__job-header">
+          <h4>Software Engineer — <a href="https://play.google.com/store/apps/details?id=com.medex.yodawy" target="_blank" class="link">Yodawy</a></h4>
+          <span class="resume__date">Dec 2021 → Aug 2023</span>
+        </div>
+        <ul class="resume__list">
+          <li>Built and maintained Medical Approvals web app serving AXA, MetLife, and Bupa</li>
+          <li>Developed CMS powering the consumer Yodawy app (1M+ downloads)</li>
+          <li>Contributed to event-driven backend services using Java, Vert.x, Temporal.io, and Kafka</li>
+        </ul>
+        <div class="resume__tech">PHP/Laravel · Java · Vert.x · Temporal.io · Kafka · MySQL</div>
+      </div>
+
+      <div class="resume__job">
+        <div class="resume__job-header">
+          <h4>Software Engineer (Freelance) — Aramex</h4>
+          <span class="resume__date">Aug 2022 → Dec 2022</span>
+        </div>
+        <ul class="resume__list">
+          <li>Built TypeScript automation for order delivery validation at scale with memory-efficient streaming</li>
+        </ul>
+        <div class="resume__tech">TypeScript</div>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="resume__section">
+      <h3 class="resume__heading">Education</h3>
+      <div class="resume__job">
+        <div class="resume__job-header">
+          <h4>B.Sc. Computer Science — El Shorouk Academy, Egypt</h4>
+          <span class="resume__date">Sep 2017 → Jun 2021</span>
+        </div>
+        <p class="resume__note">Graduated with Honors · Grade: Very Good</p>
+      </div>
+    </div>
+
+    <!-- Awards -->
+    <div class="resume__section">
+      <h3 class="resume__heading">Awards</h3>
+      <div class="resume__awards">
+        <div class="award">
+          <span class="award__icon">🥈</span>
+          <div>
+            <strong>ICPC Local Silver Medalist</strong>
+            <p>International Collegiate Programming Contest — Local Universities Round</p>
+          </div>
+        </div>
+        <div class="award">
+          <span class="award__icon">🏆</span>
+          <div>
+            <strong>ECPC 2019 & 2020 Competitor</strong>
+            <p>Egyptian Collegiate Programming Championship</p>
+          </div>
+        </div>
+        <div class="award">
+          <span class="award__icon">🥇</span>
+          <div>
+            <strong>SHA IEEE Robo-Cup 2017 — Gold Medal</strong>
+            <p>Robotics Competition</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="resume__section">
+      <h3 class="resume__heading">Skills</h3>
+      <div class="skills__grid">
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <p>PHP · Java · Python · TypeScript · JavaScript · SQL</p>
+        </div>
+        <div class="skill-group">
+          <h4>Backend & Frameworks</h4>
+          <p>Laravel · Vert.x · Temporal.io · Vue.js · Livewire · AlpineJS</p>
+        </div>
+        <div class="skill-group">
+          <h4>Cloud & Infrastructure</h4>
+          <p>AWS (EC2, ECS, RDS, S3, CloudFront, CloudWatch) · Docker</p>
+        </div>
+        <div class="skill-group">
+          <h4>Data & Messaging</h4>
+          <p>MySQL · Redis · Apache Kafka · Event-Driven Architecture</p>
+        </div>
+        <div class="skill-group">
+          <h4>Practices</h4>
+          <p>Microservices · Distributed Systems · System Design · OOP · Design Patterns · Unit Testing</p>
+        </div>
+        <div class="skill-group">
+          <h4>Spoken Languages</h4>
+          <p>Arabic (Native) · English (Professional)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__links">
+      <a href="https://www.linkedin.com/in/mohamd-hashim" target="_blank" class="footer__link">LinkedIn</a>
+      <a href="https://github.com/mohamdhashim" target="_blank" class="footer__link">GitHub</a>
+      <a href="mailto:mohamdhashiem@gmail.com" class="footer__link">Email</a>
+    </div>
+    <p class="footer__copy">Built by Mohamed Hashim · 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
