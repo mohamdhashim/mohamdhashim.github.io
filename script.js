@@ -2,7 +2,8 @@
 // Typing Effect
 // ================================================
 const roles = [
-  'Backend Engineer',
+  'Backend Team Lead',
+  'AI-First Engineer',
   'Automation Enthusiast',
   'AI Agent Builder',
   'Distributed Systems Nerd',

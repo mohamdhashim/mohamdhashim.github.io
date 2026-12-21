@@ -43,9 +43,11 @@
         <span class="hero__role" id="typedRole"></span>
       </div>
       <p class="hero__description">
-        Software Engineer III at <a href="https://www.pearsonschoolsandfecolleges.co.uk/activehub" target="_blank" class="link">Pearson</a>. 
-        I build backend systems that handle real traffic and solve real problems. 
-        Passionate about <strong>automation</strong>, <strong>AI agents</strong>, and projects that are either dead serious or completely crazy.
+        Senior Software Engineer and Backend Team Lead at
+        <a href="https://www.pearsonschoolsandfecolleges.co.uk/activehub" target="_blank" class="link">Pearson</a>.
+        I make slow systems fast: on a platform with <strong>1M+ users across ~3,000 schools</strong>,
+        I took worst-case class updates from <strong>59s to 2s</strong> (97% faster)
+        and lead a team that builds and reviews code with AI.
       </p>
       <div class="hero__cta">
         <a href="mailto:mohamdhashiem@gmail.com" class="btn btn--primary">Get in touch</a>
@@ -65,10 +67,16 @@
           <pre class="terminal__output">{
   "location": "Cairo, Egypt",
   "company": "Pearson",
-  "product": "ActiveHub",
-  "schools_served": "3,000+",
-  "events_per_sec": "~5,000 peak",
-  "aws_cost_reduction": "67%",
+  "role": "Senior SWE · Backend Team Lead",
+  "team": "4 devs + 1 QA",
+  "platform": "EdTech · 1M+ users · ~3,000 schools",
+  "impact_2026": {
+    "faster_data_updates": "up to 97%",
+    "throughput_per_worker": "18x",
+    "aws_resource_usage": "-67%",
+    "automated_tests": "6 → 75 files"
+  },
+  "ai_rule": "Humans own the result",
   "interests": [
     "AI Agents",
     "Backend Security",
@@ -76,7 +84,7 @@
     "System Design"
   ],
   "reading": "Architecture & security books",
-  "fun_fact": "ICPC Silver Medalist who still googles how to center a div"
+  "fun_fact": "ICPC local silver medalist who still googles how to center a div"
 }</pre>
         </div>
       </div>
@@ -89,15 +97,19 @@
     <div class="about__grid">
       <div class="about__text">
         <p>
-          I lead backend development on <a href="https://www.pearsonschoolsandfecolleges.co.uk/activehub" target="_blank" class="link">ActiveHub</a>, 
-          Pearson's flagship education platform serving thousands of schools across the UK and Europe. 
-          Before that, I built backend systems at <a href="https://play.google.com/store/apps/details?id=com.medex.yodawy" target="_blank" class="link">Yodawy</a>, 
-          Egypt's leading e-pharmacy platform with 1M+ downloads.
+          I lead backend development for the Assessments product on
+          <a href="https://www.pearsonschoolsandfecolleges.co.uk/activehub" target="_blank" class="link">ActiveHub</a>,
+          Pearson's school platform for teachers, pupils and admins. It grew from ~1,500 to ~3,000 schools across the UK and Europe, with 1M+ users.
         </p>
         <p>
-          My day-to-day involves designing event-driven microservices, optimizing cloud infrastructure, 
-          and making distributed systems reliable at scale. I've cut AWS costs by 67%, reduced data sync 
-          latency from hours to minutes, and introduced testing culture where none existed.
+          I lead a team of 4 developers and 1 QA, onboard and mentor new hires, own releases end to end,
+          and brought AI into how we design, build and review code.
+          My rule: <strong>measure the code before buying more servers.</strong>
+        </p>
+        <p>
+          Before Pearson, I built backend systems at
+          <a href="https://play.google.com/store/apps/details?id=com.medex.yodawy" target="_blank" class="link">Yodawy</a>,
+          a leading Egyptian e-pharmacy (1M+ downloads).
         </p>
         <p>
           Outside of work, I'm obsessed with <strong>automation and AI agents</strong> — I'm building things at 
@@ -110,20 +122,20 @@
         <h3 class="about__stack-title">Tech I work with</h3>
         <div class="stack-grid">
           <div class="stack-item">
-            <span class="stack-item__label">Backend</span>
-            <span class="stack-item__value">PHP/Laravel · Java · Vert.x · Temporal.io · Python</span>
+            <span class="stack-item__label">Now</span>
+            <span class="stack-item__value">PHP 8.2 · Laravel · Queues · Vue 3 · MySQL · Redis · AWS · Docker</span>
           </div>
           <div class="stack-item">
-            <span class="stack-item__label">Data</span>
-            <span class="stack-item__value">MySQL · Redis · Kafka · Event-Driven Architecture</span>
+            <span class="stack-item__label">Before</span>
+            <span class="stack-item__value">Java · Vert.x · Temporal.io · Kafka (Yodawy)</span>
           </div>
           <div class="stack-item">
-            <span class="stack-item__label">Cloud</span>
-            <span class="stack-item__value">AWS (EC2 · ECS · RDS · S3 · CloudFront) · Docker</span>
+            <span class="stack-item__label">AI</span>
+            <span class="stack-item__value">AI coding agents · AI code review · Shared AI rules</span>
           </div>
           <div class="stack-item">
-            <span class="stack-item__label">Frontend</span>
-            <span class="stack-item__value">Vue.js · Livewire · AlpineJS · Tailwind CSS</span>
+            <span class="stack-item__label">Side</span>
+            <span class="stack-item__value">Python · NLP · Automation</span>
           </div>
           <div class="stack-item">
             <span class="stack-item__label">Exploring</span>
@@ -134,23 +146,132 @@
     </div>
   </section>
 
+  <!-- 2026 Highlights -->
+  <section class="section" id="2026">
+    <h2 class="section__title"><span class="section__number">02.</span> 2026 Impact</h2>
+    <p class="section__subtitle">The year in numbers. Tap a card for the story. Speed figures are from worst-case load tests.</p>
+
+    <div class="kpis">
+      <div class="kpi"><b>97%</b><span>faster class updates (59.3s → 2.0s)</span></div>
+      <div class="kpi"><b>18x</b><span>more events processed per worker</span></div>
+      <div class="kpi"><b>67%</b><span>lower AWS resource usage</span></div>
+      <div class="kpi"><b>6 → 75</b><span>automated test files</span></div>
+    </div>
+
+    <div class="hl__grid">
+
+      <details class="hl">
+        <summary>
+          <span class="hl__tag">Performance · Scale</span>
+          <span class="hl__big">A week → under a minute</span>
+          <span class="hl__title">Near-real-time school data sync</span>
+        </summary>
+        <ul>
+          <li>New schools waited up to a week for their data. Now it lands in under a minute.</li>
+          <li>Found the bottleneck in code, not hardware. No extra servers.</li>
+          <li>Batched database writes, removed duplicate work, and let background workers scale on their own.</li>
+        </ul>
+        <div class="hl__stats">
+          <span><b>97%</b> faster class updates (59.3s → 2.0s)</span>
+          <span><b>94%</b> faster class creation</span>
+          <span><b>98%</b> faster lookups (1s → 20ms)</span>
+          <span><b>18x</b> per-worker throughput</span>
+          <span><b>95%</b> less sync traffic (20 events → 1)</span>
+        </div>
+        <p class="hl__note">Speed-ups measured in worst-case load tests.</p>
+      </details>
+
+      <details class="hl">
+        <summary>
+          <span class="hl__tag">Cloud · Efficiency</span>
+          <span class="hl__big">−67%</span>
+          <span class="hl__title">AWS resource usage</span>
+        </summary>
+        <ul>
+          <li>Optimised the code instead of scaling up.</li>
+          <li>Same workload on about a third of the resources.</li>
+          <li>Fixed a memory and storage climb in background workers.</li>
+        </ul>
+      </details>
+
+      <details class="hl">
+        <summary>
+          <span class="hl__tag">AI Engineering</span>
+          <span class="hl__big">AI-first team</span>
+          <span class="hl__title">AI across the dev life cycle</span>
+        </summary>
+        <ul>
+          <li>Led a team of 4 developers + 1 QA in using AI to draft, test and review code.</li>
+          <li>Shared AI rules in the repo, so every tool works the same way.</li>
+          <li>Rule #1: <b>humans own the result.</b></li>
+          <li>Wrote a risk-based review playbook for AI-written code.</li>
+        </ul>
+        <div class="hl__stats">
+          <span><b>6 → 75</b> automated test files</span>
+        </div>
+      </details>
+
+      <details class="hl">
+        <summary>
+          <span class="hl__tag">Reliability</span>
+          <span class="hl__big">Every failure visible</span>
+          <span class="hl__title">Data pipeline you can see into</span>
+        </summary>
+        <ul>
+          <li>Every record shows its status: pending, in progress, synced or failed.</li>
+          <li>Failures raise alerts with the reason attached.</li>
+          <li>Fixes re-run safely with one command, with a preview first.</li>
+        </ul>
+      </details>
+
+      <details class="hl">
+        <summary>
+          <span class="hl__tag">Product</span>
+          <span class="hl__big">Staff self-serve</span>
+          <span class="hl__title">Self-service admin platform</span>
+        </summary>
+        <ul>
+          <li>Content teams manage assessments with no engineering tickets.</li>
+          <li>Built in about 2 months, using AI coding tools.</li>
+          <li>Large files upload straight to S3 in parallel parts.</li>
+          <li>Role-based, time-limited access control.</li>
+        </ul>
+      </details>
+
+      <details class="hl">
+        <summary>
+          <span class="hl__tag">Privacy · Security</span>
+          <span class="hl__big">Privacy by design</span>
+          <span class="hl__title">Data privacy &amp; security hardening</span>
+        </summary>
+        <ul>
+          <li>Data erasure and anonymisation for students and staff, with audit trails.</li>
+          <li>Fixed security risks in file exports and added standard browser security headers.</li>
+          <li>Removed a third-party script hit by a widely reported supply-chain attack.</li>
+          <li>Proactive dependency patching, not last-minute upgrades.</li>
+        </ul>
+      </details>
+
+    </div>
+  </section>
+
   <!-- Experience -->
   <section class="section">
-    <h2 class="section__title"><span class="section__number">02.</span> Experience</h2>
+    <h2 class="section__title"><span class="section__number">03.</span> Experience</h2>
     <div class="timeline">
       <div class="timeline__item">
         <div class="timeline__marker"></div>
         <div class="timeline__content">
           <div class="timeline__header">
-            <h3>Software Engineer III</h3>
+            <h3>Senior Software Engineer · Backend Team Lead</h3>
             <span class="timeline__company">
               <a href="https://www.pearsonschoolsandfecolleges.co.uk/activehub" target="_blank" class="link">Pearson · ActiveHub</a>
             </span>
           </div>
-          <span class="timeline__date">Aug 2023 → Present</span>
-          <p>Lead backend developer for the Assessments team. Building event-driven microservices processing ~5K events/sec, 
-            cut AWS costs by 67%, reduced data sync from hours to minutes, grew test coverage from 0% to 40%+. 
-            Serving 3,000+ schools across UK & Europe.</p>
+          <span class="timeline__date">2024 → Present · Software Engineer II, 2023 → 2024</span>
+          <p>Backend Team Lead for Assessments on a school platform with 1M+ users across ~3,000 schools.
+            Cut data update times by up to 97% in load tests, lowered AWS resource usage by 67%,
+            led the team's AI adoption and grew automated test files from 6 to 75.</p>
         </div>
       </div>
       <div class="timeline__item">
